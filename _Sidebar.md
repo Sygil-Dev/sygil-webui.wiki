@@ -1,0 +1,2 @@
+# Upcoming features
+* [Upscalers][upscalers]
