@@ -20,4 +20,4 @@ You can use other *versions* of Stable Diffusion, and *finetunes* of Stable Diff
 
 ## [Waifu Diffusion](https://huggingface.co/hakurei/waifu-diffusion)
 
-### [v2](https://storage.googleapis.com/ws-store2/wd-v1-2-full-ema.ckpt)
+### [v2](https://storage.googleapis.com/ws-store2/wd-v1-2-full-ema.ckpt) [trimmed](https://huggingface.co/crumb/pruned-waifu-diffusion)
