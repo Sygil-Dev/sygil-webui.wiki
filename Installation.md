@@ -59,8 +59,7 @@ Once a repo has been cloned, updating it is as easy as typing `git pull` inside 
 
 --- 
 
-## Running webui,cmd for the first time 
-
+## First run
 * `webui.cmd` at the root folder (`\stable-diffusion-webui\`) is your main script that you'll always run. It has the functions to automatically do the followings:
     * Create conda env 
     * Install and update requirements
@@ -87,6 +86,8 @@ Once a repo has been cloned, updating it is as easy as typing `git pull` inside 
 ### Optional additional models 
 
 There are three more models that we need to download in order to get the most out of the functionality offered by sd-webui.
+
+> The models are placed inside `src` folder. If you don't have `src` folder inside your root directory it means that you haven't installed the dependencies for your environment yet. [Follow this step](#first-run) before proceeding.
 
 ### GFPGAN
 1. If you want to use GFPGAN to improve generated faces, you need to install it separately.
