@@ -1,1 +1,1 @@
-# Wiki is deprecated use [the new documentation website](https://sd-webui.github.io/stable-diffusion-webui/docs/2.linux-installation.html)
+# Wiki is deprecated use [the new documentation website](https://sygil-dev.github.io/sygil-webui/)
